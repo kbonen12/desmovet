@@ -1,5 +1,5 @@
 ---
-title: "The Gold Standard That Wasn't"
+title: "Did You Get Them to Sign?"
 description: "Why the veterinarian, not the support staff, should be the one presenting the estimate."
 author: "Kyle B."
 tags: [emergency, practice, opinion]
