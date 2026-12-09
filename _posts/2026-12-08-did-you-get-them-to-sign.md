@@ -7,7 +7,7 @@ tags: [emergency, practice, opinion]
 
 ## Presenting the estimate
 
-One of my first jobs in veterinary medicine was as a veterinary assistant at an emergency hospital. That really means I was a janitor who sometimes got to talk to clients and take vitals. The hospital was in a lower-income area, and many of the clients who came in could barely afford the $175 emergency exam fee.
+One of my first jobs in veterinary medicine was as a veterinary assistant at an emergency hospital. That meant a little bit of everything: cleaning, restraining, talking to clients, and taking vitals. Many of the clients who came in could barely afford the $175 emergency exam fee.
 
 After check-in and payment, we assistants would "get a history" for the doctor. We'd talk with the owners about what was going on with their pet and why they were in today. Then we'd take the pet back, get a heart rate, respiratory rate, temperature, and blood pressure, and relay all of it to the attending veterinarian. The veterinarian would go talk with the owner, examine the pet themselves, and come up with a diagnostic and treatment plan.
 
@@ -27,7 +27,7 @@ But when Mrs. Brighton asks why you want to run a $95 venous blood gas on her ca
 
 ## "Did you get them to sign?"
 
-The second thing is "failed to get them to sign the estimate." This is where we greedy bastard veterinarians who are paid on production come in. How many times a day do you hear, "Did you get them to sign the estimate?" It's a paradoxical sentence. It makes you sound like a car salesman who didn't land the sale, but it's also full of disappointment, knowing an animal went without the care it needed.
+The second thing is "failed to get them to sign the estimate." How many times a day do you hear, "Did you get them to sign the estimate?" It's a paradoxical sentence. It makes you sound like a car salesman who didn't land the sale, but it's also full of disappointment, knowing an animal went without the care it needed.
 
 ## The gold standard
 
@@ -47,9 +47,11 @@ Why? Because you know exactly why you put each diagnostic on the estimate, and w
 
 I can't say this enough: I am not knocking technicians' and assistants' knowledge or abilities. But you have an advanced degree. You went through grueling years of learning physiology so that you could practice medicine, and you should use it.
 
-You should use it because you're a greedy bastard veterinarian who makes more money when owners sign estimates. And you should use it because it means fewer animals going without the treatment they need.
+You should use it because it means more owners understand what their pet needs, and fewer animals go without the treatment they need.
 
 It doesn't matter how many times you tell Mrs. Brighton you want to run a venous blood gas on Mr. Paddington to assess his renal values, look for and categorize azotemia, and check his electrolyte status. Or that your blood gas only gives you a creatinine, so you also need a chemistry panel to get his BUN and see the whole kidney picture. When the assistant comes in and presents the estimate, Mrs. Brighton won't know what a venous blood gas is, why there's a chemistry panel on there too, or why you can't just run the CBC her regular vet runs at his yearly checkups.
+
+I know what you're thinking. It's 2 a.m., there are six patients in the waiting room, and a hit-by-car just came through the back door. Who has time to present every estimate? I get it. That's exactly why support staff present them in the first place. But think about what the alternative costs. The five minutes you spend explaining Estimate A yourself is often less than the twenty you'll spend building Estimates B and C after the client turns it down. And you don't have to present every one. Start with the big ones, the complicated ones, and the ones where the client is already hesitating. Your team will know which ones need you.
 
 ## You are the veterinarian
 
