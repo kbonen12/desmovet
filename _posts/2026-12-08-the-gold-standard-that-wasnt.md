@@ -49,7 +49,7 @@ I can't say this enough: I am not knocking technicians' and assistants' knowledg
 
 You should use it because you're a greedy bastard veterinarian who makes more money when owners sign estimates. And you should use it because it means fewer animals going without the treatment they need.
 
-It doesn't matter how many times you tell Mrs. Brighton you want to run a venous blood gas on Mr. Paddington to assess his renal values, look for and categorize azotemia, and check his electrolyte status. Or that your blood gas only gives you a creatinine, so you also need a chemistry panel to get his BUN and see the whole kidney picture. When the assistant comes in and presents the estimate, she won't know what a venous blood gas is, why there's a chemistry panel on there too, or why you can't just run the CBC her regular vet runs at his yearly checkups.
+It doesn't matter how many times you tell Mrs. Brighton you want to run a venous blood gas on Mr. Paddington to assess his renal values, look for and categorize azotemia, and check his electrolyte status. Or that your blood gas only gives you a creatinine, so you also need a chemistry panel to get his BUN and see the whole kidney picture. When the assistant comes in and presents the estimate, Mrs. Brighton won't know what a venous blood gas is, why there's a chemistry panel on there too, or why you can't just run the CBC her regular vet runs at his yearly checkups.
 
 ## You are the veterinarian
 
